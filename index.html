@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nova World | eBook Cover Designer</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  font-family: Arial, sans-serif;
+  background:#0e0d19;
+  color:white;
+  line-height:1.6;
+}
+header {
+  padding:22px 8%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-bottom:1px solid #302d40;
+}
+.logo { font-size:24px; font-weight:bold; color:#c5a5ff; }
+nav a {
+  color:white; text-decoration:none;
+  margin-left:20px; font-size:14px;
+}
+.hero {
+  text-align:center;
+  padding:100px 20px 80px;
+}
+.hero h1 { font-size:clamp(36px,6vw,65px); line-height:1.15; }
+.hero h1 span { color:#c5a5ff; }
+.hero p { color:#c3bfd0; margin:20px auto; max-width:550px; }
+.btn {
+  display:inline-block;
+  background:#a77bff;
+  color:#160d28;
+  padding:13px 25px;
+  border-radius:7px;
+  text-decoration:none;
+  font-weight:bold;
+  margin-top:15px;
+}
+section { padding:65px 8%; }
+.section-title { text-align:center; font-size:32px; margin-bottom:35px; }
+.gallery {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:25px;
+}
+.book {
+  background:#211d30;
+  border-radius:12px;
+  padding:12px;
+  text-align:center;
+}
+.book img {
+  width:100%;
+  aspect-ratio:2/3;
+  object-fit:cover;
+  border-radius:6px;
+  background:#302a40;
+}
+.book h3 { margin-top:12px; }
+.about, .contact {
+  max-width:750px;
+  margin:auto;
+  text-align:center;
+  color:#c3bfd0;
+}
+footer {
+  text-align:center;
+  padding:25px;
+  border-top:1px solid #302d40;
+  color:#aaa3b8;
+}
+@media(max-width:600px) {
+  header { flex-direction:column; gap:12px; }
+  nav a { margin:0 7px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">NOVA WORLD</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>Beautiful Covers.<br><span>Powerful Stories.</span></h1>
+  <p>I create creative, eye-catching eBook covers that help authors present their stories beautifully.</p>
+  <a href="#portfolio" class="btn">Explore My Designs</a>
+</div>
+
+<section id="portfolio">
+  <h2 class="section-title">My Portfolio</h2>
+  <div class="gallery">
+    <div class="book">
+      <img src="cover1.jpg" alt="eBook cover design 1">
+      <h3>Design One</h3>
+    </div>
+    <div class="book">
+      <img src="cover2.jpg" alt="eBook cover design 2">
+      <h3>Design Two</h3>
+    </div>
+    <div class="book">
+      <img src="cover3.jpg" alt="eBook cover design 3">
+      <h3>Design Three</h3>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <div class="about">
+    <p>Welcome to Nova World! I'm an eBook cover designer passionate about creating attractive, memorable book covers. My goal is to help authors turn their ideas into beautiful visual experiences.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">Let's Work Together</h2>
+  <div class="contact">
+    <p>Have a book that needs a beautiful cover? I'd love to hear about your project.</p>
+    <a class="btn" href="mailto:YOUR_EMAIL@example.com">Contact Me</a>
+  </div>
+</section>
+
+<footer>
+  © 2026 Nova World. All Rights Reserved.
+</footer>
+
+</body>
+</html>
